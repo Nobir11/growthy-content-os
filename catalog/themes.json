@@ -1,0 +1,212 @@
+[
+  {
+    "name": "growthy-orange",
+    "bg": "#FFFFFF",
+    "accent": "#FF6A00",
+    "ink": "#111111",
+    "mood": "premium editorial"
+  },
+  {
+    "name": "charcoal-punch",
+    "bg": "#18181B",
+    "accent": "#FF6A00",
+    "ink": "#FFFFFF",
+    "mood": "bold"
+  },
+  {
+    "name": "paper-proof",
+    "bg": "#FAF8F3",
+    "accent": "#FF6A00",
+    "ink": "#111111",
+    "mood": "trust"
+  },
+  {
+    "name": "midnight-ledger",
+    "bg": "#0B1020",
+    "accent": "#FF6A00",
+    "ink": "#FFFFFF",
+    "mood": "finance"
+  },
+  {
+    "name": "clinic-clean",
+    "bg": "#F4FBFA",
+    "accent": "#FF6A00",
+    "ink": "#0F2E2A",
+    "mood": "health"
+  },
+  {
+    "name": "courtroom",
+    "bg": "#101828",
+    "accent": "#FF6A00",
+    "ink": "#FFFFFF",
+    "mood": "authority"
+  },
+  {
+    "name": "kitchen-warm",
+    "bg": "#FFF7ED",
+    "accent": "#FF6A00",
+    "ink": "#431407",
+    "mood": "food"
+  },
+  {
+    "name": "studio-red",
+    "bg": "#1A0505",
+    "accent": "#FF6A00",
+    "ink": "#FFFFFF",
+    "mood": "energy"
+  },
+  {
+    "name": "sage-system",
+    "bg": "#F2F7F0",
+    "accent": "#FF6A00",
+    "ink": "#1C2A1C",
+    "mood": "calm"
+  },
+  {
+    "name": "royal-brief",
+    "bg": "#171233",
+    "accent": "#FF6A00",
+    "ink": "#FFFFFF",
+    "mood": "luxury"
+  },
+  {
+    "name": "newsroom",
+    "bg": "#FFFFFF",
+    "accent": "#FF6A00",
+    "ink": "#111111",
+    "mood": "journalism"
+  },
+  {
+    "name": "terminal-green",
+    "bg": "#05110A",
+    "accent": "#FF6A00",
+    "ink": "#D1FAE5",
+    "mood": "dev"
+  },
+  {
+    "name": "sunset-sell",
+    "bg": "#2A0E04",
+    "accent": "#FF6A00",
+    "ink": "#FFF7ED",
+    "mood": "sales"
+  },
+  {
+    "name": "ice-audit",
+    "bg": "#EFF6FF",
+    "accent": "#FF6A00",
+    "ink": "#172554",
+    "mood": "audit"
+  },
+  {
+    "name": "rose-founder",
+    "bg": "#FFF1F2",
+    "accent": "#FF6A00",
+    "ink": "#4C0519",
+    "mood": "personal"
+  },
+  {
+    "name": "mono-receipt",
+    "bg": "#F5F5F4",
+    "accent": "#FF6A00",
+    "ink": "#111111",
+    "mood": "receipt"
+  },
+  {
+    "name": "gold-proof",
+    "bg": "#1C1503",
+    "accent": "#FF6A00",
+    "ink": "#FEF3C7",
+    "mood": "premium"
+  },
+  {
+    "name": "violet-agent",
+    "bg": "#1E1B4B",
+    "accent": "#FF6A00",
+    "ink": "#EDE9FE",
+    "mood": "ai"
+  },
+  {
+    "name": "teal-trust",
+    "bg": "#042F2E",
+    "accent": "#FF6A00",
+    "ink": "#CCFBF1",
+    "mood": "trust"
+  },
+  {
+    "name": "brick-local",
+    "bg": "#2B1208",
+    "accent": "#FF6A00",
+    "ink": "#FFEDD5",
+    "mood": "local"
+  },
+  {
+    "name": "sky-launch",
+    "bg": "#F0F9FF",
+    "accent": "#FF6A00",
+    "ink": "#082F49",
+    "mood": "launch"
+  },
+  {
+    "name": "forest-growth",
+    "bg": "#052E16",
+    "accent": "#FF6A00",
+    "ink": "#DCFCE7",
+    "mood": "growth"
+  },
+  {
+    "name": "plum-story",
+    "bg": "#2E1065",
+    "accent": "#FF6A00",
+    "ink": "#F5F3FF",
+    "mood": "story"
+  },
+  {
+    "name": "sand-minimal",
+    "bg": "#FAF6EF",
+    "accent": "#FF6A00",
+    "ink": "#292524",
+    "mood": "minimal"
+  },
+  {
+    "name": "electric-blue",
+    "bg": "#030712",
+    "accent": "#FF6A00",
+    "ink": "#DBEAFE",
+    "mood": "tech"
+  },
+  {
+    "name": "coral-creator",
+    "bg": "#FFF5F0",
+    "accent": "#FF6A00",
+    "ink": "#431407",
+    "mood": "creator"
+  },
+  {
+    "name": "graphite-pro",
+    "bg": "#27272A",
+    "accent": "#FF6A00",
+    "ink": "#FAFAFA",
+    "mood": "pro"
+  },
+  {
+    "name": "mint-money",
+    "bg": "#ECFDF5",
+    "accent": "#FF6A00",
+    "ink": "#064E3B",
+    "mood": "money"
+  },
+  {
+    "name": "crimson-hook",
+    "bg": "#450A0A",
+    "accent": "#FF6A00",
+    "ink": "#FEE2E2",
+    "mood": "hook"
+  },
+  {
+    "name": "ivory-authority",
+    "bg": "#FFFFF0",
+    "accent": "#FF6A00",
+    "ink": "#1C1917",
+    "mood": "authority"
+  }
+]

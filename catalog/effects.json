@@ -1,0 +1,242 @@
+[
+  {
+    "name": "pain-counter",
+    "use": "count the loss"
+  },
+  {
+    "name": "proof-receipt",
+    "use": "show receipt card"
+  },
+  {
+    "name": "dm-inbox",
+    "use": "DM arrives"
+  },
+  {
+    "name": "calendar-tear",
+    "use": "deadline"
+  },
+  {
+    "name": "chart-climb",
+    "use": "growth chart"
+  },
+  {
+    "name": "chart-crash",
+    "use": "drop chart"
+  },
+  {
+    "name": "checklist-strike",
+    "use": "cross excuses"
+  },
+  {
+    "name": "quote-serif",
+    "use": "buyer quote"
+  },
+  {
+    "name": "stamp-verdict",
+    "use": "stamp verdict"
+  },
+  {
+    "name": "split-before-after",
+    "use": "before after"
+  },
+  {
+    "name": "phone-scroll",
+    "use": "feed scroll"
+  },
+  {
+    "name": "profile-zoom",
+    "use": "profile zoom"
+  },
+  {
+    "name": "comment-pop",
+    "use": "comment pop"
+  },
+  {
+    "name": "send-arrow",
+    "use": "send to friend"
+  },
+  {
+    "name": "save-bookmark",
+    "use": "save cue"
+  },
+  {
+    "name": "hook-slam",
+    "use": "title slam"
+  },
+  {
+    "name": "word-highlight",
+    "use": "hero word"
+  },
+  {
+    "name": "number-countup",
+    "use": "count up"
+  },
+  {
+    "name": "logo-reveal",
+    "use": "logo reveal"
+  },
+  {
+    "name": "card-stack",
+    "use": "card stack"
+  },
+  {
+    "name": "card-fan",
+    "use": "card fan"
+  },
+  {
+    "name": "window-glass",
+    "use": "glass window"
+  },
+  {
+    "name": "poster-wall",
+    "use": "poster wall"
+  },
+  {
+    "name": "ticker-news",
+    "use": "news ticker"
+  },
+  {
+    "name": "terminal-type",
+    "use": "typing"
+  },
+  {
+    "name": "chat-bubble",
+    "use": "chat bubbles"
+  },
+  {
+    "name": "voice-wave",
+    "use": "waveform"
+  },
+  {
+    "name": "map-pin",
+    "use": "location pin"
+  },
+  {
+    "name": "clock-spin",
+    "use": "time passing"
+  },
+  {
+    "name": "money-rain",
+    "use": "money rain"
+  },
+  {
+    "name": "funnel-leak",
+    "use": "funnel leak"
+  },
+  {
+    "name": "ladder-steps",
+    "use": "step ladder"
+  },
+  {
+    "name": "bridge-gap",
+    "use": "gap bridge"
+  },
+  {
+    "name": "magnet-pull",
+    "use": "lead magnet"
+  },
+  {
+    "name": "shield-trust",
+    "use": "trust shield"
+  },
+  {
+    "name": "target-hit",
+    "use": "target hit"
+  },
+  {
+    "name": "rocket-launch",
+    "use": "launch"
+  },
+  {
+    "name": "gear-system",
+    "use": "system gears"
+  },
+  {
+    "name": "puzzle-fit",
+    "use": "puzzle fit"
+  },
+  {
+    "name": "mirror-compare",
+    "use": "compare"
+  },
+  {
+    "name": "spotlight-focus",
+    "use": "spotlight"
+  },
+  {
+    "name": "curtain-reveal",
+    "use": "curtain reveal"
+  },
+  {
+    "name": "door-open",
+    "use": "door open"
+  },
+  {
+    "name": "key-unlock",
+    "use": "unlock"
+  },
+  {
+    "name": "bell-notify",
+    "use": "notification"
+  },
+  {
+    "name": "fire-trend",
+    "use": "trending"
+  },
+  {
+    "name": "ice-cold",
+    "use": "cold audience"
+  },
+  {
+    "name": "seed-grow",
+    "use": "growth seed"
+  },
+  {
+    "name": "crown-authority",
+    "use": "authority"
+  },
+  {
+    "name": "mic-podcast",
+    "use": "podcast"
+  },
+  {
+    "name": "camera-record",
+    "use": "recording"
+  },
+  {
+    "name": "edit-timeline",
+    "use": "timeline"
+  },
+  {
+    "name": "caption-karaoke",
+    "use": "karaoke captions"
+  },
+  {
+    "name": "subtitle-pop",
+    "use": "subtitle pop"
+  },
+  {
+    "name": "frame-reel",
+    "use": "reel frame"
+  },
+  {
+    "name": "grid-posts",
+    "use": "post grid"
+  },
+  {
+    "name": "heart-like",
+    "use": "likes"
+  },
+  {
+    "name": "eye-views",
+    "use": "views"
+  },
+  {
+    "name": "share-send",
+    "use": "shares"
+  },
+  {
+    "name": "follow-button",
+    "use": "follow cue"
+  }
+]
